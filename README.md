@@ -77,12 +77,12 @@ flowchart TD
 
 Using `uv` (recommended):
 ```bash
-uv pip install crispr-cas-offtarget-predictor
+uv pip install "git+https://github.com/devsoniclk/crispr-cas-offtarget-predictor.git"
 ```
 
 Or using standard `pip`:
 ```bash
-pip install crispr-cas-offtarget-predictor
+pip install "git+https://github.com/devsoniclk/crispr-cas-offtarget-predictor.git"
 ```
 
 For development:
